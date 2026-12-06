@@ -42,6 +42,12 @@ bypassed in under an hour. So treat a scanner as one signal and read the files.
 7. **Pinning and updates.** Prefer a fixed `version` / commit `sha`; archives with `sha256`. Note whether auto-update
    is on for this marketplace — an approved version can change later (rug pull).
 
+## Scanner
+
+For a skill folder, run `security-kit:skill-inspector` first (NVIDIA SkillSpector: 71 patterns in 17 categories,
+static with `--no-llm`). Its score is one signal; the steps above still apply, above all for hooks, MCP servers and
+what runs outside the sandbox.
+
 ## Useful commands
 
 ```bash

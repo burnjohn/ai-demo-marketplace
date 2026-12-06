@@ -15,6 +15,7 @@ Security checks for AI agent setups: Rule of Two audit of local/CI/MCP agent con
 | --- | --- |
 | `agent-setup-audit` | check settings.json, .mcp.json, hooks and CI agents against the Rule of Two |
 | `plugin-vetting` | decide whether a plugin, skill, marketplace or MCP server is safe to install or update |
+| `skill-inspector` | scan a skill with NVIDIA SkillSpector (static, `--no-llm`) and add a source-aware review; verdict APPROVE / CAUTION / REJECT. Needs the `skillspector` CLI, pinned install in `THIRD_PARTY.md`. Apache-2.0, see `THIRD_PARTY.md` |
 | `session-secrets-scan` | find secrets the agent copied into its own session history |
 
 ## Pair it with managed settings

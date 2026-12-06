@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "security-kit",
   "version": "1.0.0",
-  "description": "Security checks for AI agent setups: Rule of Two audit of local/CI/MCP agent config, vetting a plugin/skill/MCP before install, scanning agent session history for leaked secrets.",
+  "description": "Security checks for AI agent setups: Rule of Two audit of local/CI/MCP agent config, vetting a plugin/skill/MCP before install (with NVIDIA SkillSpector), scanning agent session history for leaked secrets.",
   "author": {
     "name": "burnjohn"
   },

@@ -102,7 +102,7 @@
     {
       "name": "security-kit",
       "source": "./plugins/security-kit",
-      "description": "Security checks for AI agent setups: Rule of Two audit, plugin/skill/MCP vetting, secrets in agent session history.",
+      "description": "Security checks for AI agent setups: Rule of Two audit, plugin/skill/MCP vetting with NVIDIA SkillSpector, secrets in agent session history.",
       "category": "security"
     }
   ]
