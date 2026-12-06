@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "sdd-workflow",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Spec-Driven Development workflow: spec -> plan -> implement -> test -> verify -> retro. Ships the authoring and verification agents, the multi-agent retrospective skill, and the slash commands that drive the chain. Execution agents come from `code-agents`.",
   "author": { "name": "burnjohn" },
   "repository": "https://github.com/burnjohn/ai-demo-marketplace",
@@ -9,6 +9,7 @@
   "dependencies": [
     "research-tools@ai-demo-marketplace@^1.0.0",
     "code-agents@ai-demo-marketplace@^1.0.0",
-    "frontend-skills@ai-demo-marketplace@^2.0.0"
+    "frontend-skills@ai-demo-marketplace@^2.0.0",
+    "typescript-skills@ai-demo-marketplace@^1.0.0"
   ]
 }

@@ -2,6 +2,13 @@
 
 All notable changes to `sdd-workflow` are documented here. Versioning follows [SemVer](https://semver.org/).
 
+## 2.0.1
+
+### Fixed
+- Declare `typescript-skills` as a dependency. `implementation-planner` and `plan-verifier` preload
+  `typescript-skills:typescript-expert`; it arrived only through `code-agents`, so it would vanish if that plugin
+  dropped it. Found by the marketplace linter's skill-reference check.
+
 ## 2.0.0
 
 ### Removed (breaking)
