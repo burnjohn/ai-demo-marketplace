@@ -44,6 +44,66 @@
       "source": "./plugins/sdd-workflow",
       "description": "Spec-Driven Development workflow (spec -> plan -> implement -> test -> verify -> retro) with slash commands. Depends on research-tools, code-agents and frontend-skills.",
       "category": "workflow"
+    },
+    {
+      "name": "laravel-vue-skills",
+      "source": "./plugins/laravel-vue-skills",
+      "description": "Skill pack for Laravel 12 + PHP 8.4 + MySQL + ClickHouse + Vue 2.7: architecture, best practices, testing, table design, UI check.",
+      "category": "development"
+    },
+    {
+      "name": "review-gate",
+      "source": "./plugins/review-gate",
+      "description": "Code-review rules (Must/Should/Consider) and an OWASP-based security review for Laravel + ClickHouse + Vue; project rules come from AGENTS.md.",
+      "category": "development"
+    },
+    {
+      "name": "sdd-ledger",
+      "source": "./plugins/sdd-ledger",
+      "description": "Retrospective and ledger of an SDD run: tokens, agents, time, review rounds; bundled run-cost script reads Claude Code transcripts.",
+      "category": "workflow"
+    },
+    {
+      "name": "sdd-workflow-1",
+      "source": "./plugins/sdd-workflow-1",
+      "description": "SDD pipeline, variant 1: a separate agent per stage (spec, plan, implement, test, verify, review, PR self-review). For big autonomous features.",
+      "category": "workflow"
+    },
+    {
+      "name": "sdd-workflow-2",
+      "source": "./plugins/sdd-workflow-2",
+      "description": "SDD pipeline, variant 2: spec, plan and run in a longer main session; one implementer per lane and one review gate. Spends fewer tokens.",
+      "category": "workflow"
+    },
+    {
+      "name": "presentation-kit",
+      "source": "./plugins/presentation-kit",
+      "description": "Interactive HTML presentations for workshops and talks: step reveal, presenter panel, copyable prompts, screenshot QA.",
+      "category": "productivity"
+    },
+    {
+      "name": "demo-video-kit",
+      "source": "./plugins/demo-video-kit",
+      "description": "Short feature demo videos with Remotion from real app screens, captions and optional ElevenLabs voice-over.",
+      "category": "productivity"
+    },
+    {
+      "name": "productivity-kit",
+      "source": "./plugins/productivity-kit",
+      "description": "Writing and research helpers: Ukrainian humanizer, YouTube comments analysis.",
+      "category": "productivity"
+    },
+    {
+      "name": "seo-kit",
+      "source": "./plugins/seo-kit",
+      "description": "Evidence-based technical SEO and AI-search audit with scores and a fix plan.",
+      "category": "productivity"
+    },
+    {
+      "name": "security-kit",
+      "source": "./plugins/security-kit",
+      "description": "Security checks for AI agent setups: Rule of Two audit, plugin/skill/MCP vetting, secrets in agent session history.",
+      "category": "security"
     }
   ]
 }

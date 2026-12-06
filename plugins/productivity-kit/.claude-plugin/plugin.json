@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "productivity-kit",
+  "version": "1.0.0",
+  "description": "Everyday writing and research helpers: rewrite Ukrainian text so it reads like a person wrote it, fetch and analyze YouTube comments.",
+  "author": {
+    "name": "burnjohn"
+  },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": [
+    "writing",
+    "ukrainian",
+    "youtube",
+    "productivity"
+  ]
+}

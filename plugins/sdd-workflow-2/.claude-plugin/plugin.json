@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sdd-workflow-2",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development, variant 2 (token-saving): write-spec, write-plan and run-plan run in a long main session; one implementer per lane and one reviewer gate. Not the same as the sdd-workflow plugin or code-agents.",
+  "author": { "name": "burnjohn" },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": ["sdd","spec-driven","workflow","agents","laravel","vue","token-saving"],
+  "dependencies": [
+    "laravel-vue-skills@ai-demo-marketplace@^1.0.0",
+    "review-gate@ai-demo-marketplace@^1.0.0",
+    "sdd-ledger@ai-demo-marketplace@^1.0.0"
+  ]
+}

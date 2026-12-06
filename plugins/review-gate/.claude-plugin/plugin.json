@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "review-gate",
+  "version": "1.0.0",
+  "description": "Reviewer rule set (acceptance-criteria traceability, hard rules loaded from AGENTS.md, Must/Should/Consider severities) and an OWASP Top 10:2025 security skill for Laravel + ClickHouse + Vue, with multi-tenant visibility rules.",
+  "author": { "name": "burnjohn" },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": ["review", "security", "owasp", "laravel", "code-review"]
+}

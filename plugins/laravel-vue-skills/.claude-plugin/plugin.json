@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "laravel-vue-skills",
+  "version": "1.0.0",
+  "description": "Skill pack for Laravel 12 + PHP 8.4 backends with MySQL and ClickHouse, and Vue 2.7 frontends: Laravel conventions, PHPUnit testing, onion architecture, ClickHouse and MySQL design, Vue 2 best practices, frontend architecture, and an agent-driven UI check.",
+  "author": { "name": "burnjohn" },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": ["laravel", "php", "vue", "vue2", "clickhouse", "mysql", "phpunit", "architecture", "skills"]
+}

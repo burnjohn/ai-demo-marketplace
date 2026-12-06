@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sdd-ledger",
+  "version": "1.0.0",
+  "description": "Retrospective and learning ledger for spec-driven runs: `workflow-retro` writes a per-run ledger row (tokens, agents, time, review rounds) and `engineering-insights` records dated lessons in INSIGHTS.md.",
+  "author": { "name": "burnjohn" },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": ["retro", "ledger", "insights", "sdd", "workflow"]
+}

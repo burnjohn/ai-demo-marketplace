@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "demo-video-kit",
+  "version": "1.0.0",
+  "description": "Short product demo videos of one feature with Remotion: real screens from the running app, captions, optional ElevenLabs voice-over, draft-render QA.",
+  "author": {
+    "name": "burnjohn"
+  },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": [
+    "video",
+    "remotion",
+    "demo",
+    "voice-over"
+  ]
+}

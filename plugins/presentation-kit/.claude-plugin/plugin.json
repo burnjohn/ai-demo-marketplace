@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "presentation-kit",
+  "version": "1.0.0",
+  "description": "Interactive HTML presentations for workshops, trainings and talks: narrative, step-by-step reveal, presenter panel with notes and copyable prompts, screenshot QA.",
+  "author": {
+    "name": "burnjohn"
+  },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": [
+    "presentation",
+    "slides",
+    "deck",
+    "workshop"
+  ]
+}

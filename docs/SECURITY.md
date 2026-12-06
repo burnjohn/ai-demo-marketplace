@@ -22,10 +22,11 @@ Plugins are installed by people who trust them with a repository, and sometimes 
 
 ## Enforcement
 
-Right now these rules are enforced by **review**. Every change to a plugin or the catalog should be checked for:
+Every PR runs `.github/workflows/validate.yml`:
 
-- secret patterns: `-----BEGIN ... PRIVATE KEY-----`, `AKIA…` (AWS), GitHub tokens, `token=`/`secret=`/`password=` with a non-empty value;
-- absolute paths: `/Users/`, `/home/`, `C:\`;
-- reaching outside the directory: `..` in a plugin `source`.
+- `scripts/validate-marketplace.mjs` fails on secret patterns, absolute paths, `..` in a `source`, invisible Unicode characters (tag characters, zero-width, bidi controls — they can hide instructions from a reviewer), binary files in a plugin, and a plugin without its own line in `CODEOWNERS`;
+- `claude plugin validate .` and `claude plugin validate <plugin> --strict` for every plugin.
 
-> **Workshop note:** a later stage adds `scripts/validate-marketplace.mjs` (a structural linter that fails on the patterns above) wired into GitHub Actions CI, alongside `claude plugin validate . --strict`, as a required gate on every PR. Both checks are offline and require no API key, so fork PRs (run via `pull_request`, not `pull_request_target`) get no access to repository secrets.
+Both checks are offline and need no API key, so fork PRs (`pull_request`, not `pull_request_target`) get no repository secrets. Actions are pinned to commit SHAs and the Claude Code CLI to a version.
+
+The linter is a floor, not a review: skill scanners have been bypassed with padding, bytecode and "corporate configuration" wording. A human still reads every file a PR adds, including what runs outside the sandbox (hooks, MCP servers, `bin/`, scripts). `security-kit:plugin-vetting` is the checklist.

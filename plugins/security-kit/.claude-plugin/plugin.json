@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "security-kit",
+  "version": "1.0.0",
+  "description": "Security checks for AI agent setups: Rule of Two audit of local/CI/MCP agent config, vetting a plugin/skill/MCP before install, scanning agent session history for leaked secrets.",
+  "author": {
+    "name": "burnjohn"
+  },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": [
+    "security",
+    "prompt-injection",
+    "supply-chain",
+    "secrets",
+    "mcp"
+  ]
+}

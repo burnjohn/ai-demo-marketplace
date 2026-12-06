@@ -25,6 +25,16 @@ The catalog currently ships six plugins in three layers — knowledge packs (`fr
 (`sdd-workflow`). Each layer is installable on its own; `sdd-workflow` pulls what it needs through its
 declared `dependencies`. See [`plugins/README.md`](./plugins/README.md) for the dependency table.
 
+## Catalog
+
+| Group | Plugins |
+| --- | --- |
+| React / Next.js course stack | `research-tools`, `frontend-skills`, `typescript-skills`, `testing-skills`, `code-agents`, `sdd-workflow` |
+| Laravel / Vue SDD pipelines | `sdd-workflow-1` (a separate agent per stage), `sdd-workflow-2` (a longer main session takes more tasks); shared `laravel-vue-skills`, `review-gate`, `sdd-ledger` |
+| Kits | `presentation-kit`, `demo-video-kit`, `productivity-kit`, `seo-kit`, `security-kit` |
+
+Both SDD pipelines read project facts (paths, lanes, commands, roles) from a `## SDD settings` section in the project's `AGENTS.md`; see each plugin's README.
+
 ## Updating (two different things)
 
 | Command | What it does |
@@ -50,8 +60,8 @@ CODEOWNERS · CONTRIBUTING.md
 The baseline is deliberately minimal so we can build it up live. Later branches add, roughly in order:
 
 1. The first real plugins (a skill, a read-only agent).
-2. A structural linter (`scripts/validate-marketplace.mjs`) — secrets / absolute-path / escape checks.
-3. GitHub Actions CI (`.github/workflows/validate.yml`) running the linter + `claude plugin validate`.
+2. A structural linter (`scripts/validate-marketplace.mjs`) — secrets / absolute-path / escape checks, invisible Unicode, binaries, an owner per plugin. ✅
+3. GitHub Actions CI (`.github/workflows/validate.yml`) running the linter + `claude plugin validate`, actions and CLI pinned. ✅
 4. Release/rollback helpers and a catalog website (GitHub Pages).
 
 ## Contributing

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sdd-workflow-1",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development, variant 1 (factory): a separate fresh agent per stage and per task (spec, plan, implement, test, verify, review, PR self-review), driven by the workflow-1 skill. Best for big autonomous features. Not the same as the sdd-workflow plugin.",
+  "author": { "name": "burnjohn" },
+  "repository": "https://github.com/burnjohn/ai-demo-marketplace",
+  "keywords": ["sdd","spec-driven","workflow","agents","laravel","vue","autonomous"],
+  "dependencies": [
+    "laravel-vue-skills@ai-demo-marketplace@^1.0.0",
+    "review-gate@ai-demo-marketplace@^1.0.0",
+    "sdd-ledger@ai-demo-marketplace@^1.0.0"
+  ]
+}

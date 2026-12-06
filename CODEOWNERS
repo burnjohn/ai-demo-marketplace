@@ -2,11 +2,20 @@
 # Responsible for reviewing PRs and approving new plugins into the marketplace.
 * @burnjohn
 
-# Per-plugin owners are added when each plugin is added.
-# Ownership = responsibility for review and maintenance, not exclusivity.
-/plugins/research-tools/    @burnjohn
-/plugins/frontend-skills/   @burnjohn
+# Per-plugin owners: responsibility for review and maintenance, not exclusivity.
+/plugins/research-tools/ @burnjohn
+/plugins/frontend-skills/ @burnjohn
 /plugins/typescript-skills/ @burnjohn
-/plugins/testing-skills/    @burnjohn
-/plugins/code-agents/       @burnjohn
-/plugins/sdd-workflow/      @burnjohn
+/plugins/testing-skills/ @burnjohn
+/plugins/code-agents/ @burnjohn
+/plugins/sdd-workflow/ @burnjohn
+/plugins/laravel-vue-skills/ @burnjohn
+/plugins/review-gate/ @burnjohn
+/plugins/sdd-ledger/ @burnjohn
+/plugins/sdd-workflow-1/ @burnjohn
+/plugins/sdd-workflow-2/ @burnjohn
+/plugins/presentation-kit/ @burnjohn
+/plugins/demo-video-kit/ @burnjohn
+/plugins/productivity-kit/ @burnjohn
+/plugins/seo-kit/ @burnjohn
+/plugins/security-kit/ @burnjohn
