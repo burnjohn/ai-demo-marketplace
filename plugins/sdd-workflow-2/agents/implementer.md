@@ -5,7 +5,7 @@ description: >-
   backend, frontend or database): works through the lane's tasks in the backlog, writing the code and its
   tests together, inside the lane's owned paths, each task closed only when its check is green. Takes a
   brief of paths and the lane block, not the conversation. Hands off (writes a note in the backlog and
-  stops) after 5–8 tasks, near ~500k context, after 5 red attempts or when blocked, so the main session can
+  stops) after 3–5 tasks, after ~150 tool calls, after 5 red attempts or when blocked, so the main session can
   start a fresh one. Cannot start other agents. Not code-agents:implementer or sdd-workflow:implementer.
 model: sonnet
 effort: medium
@@ -27,7 +27,8 @@ backlog file `backlog.md`; narrow check commands from the module `AGENTS.md`; no
 
 ## Before the first task
 
-1. Read your lane block and the ACs of your tasks in the spec. Read the contracts.
+1. Read your lane block and the ACs of your tasks in the spec. Read the contracts, including the plan's
+   `## Contract changes` log: a change made during the run lives there, never only in a chat message.
 2. Read the `AGENTS.md` of every module your owned paths are in. It has the narrow test commands.
 3. Load the stack skills your lane names with `Skill`, namespaced (for example
    `laravel-vue-skills:laravel-best-practices`, `laravel-vue-skills:clickhouse-best-practices`,
@@ -35,6 +36,10 @@ backlog file `backlog.md`; narrow check commands from the module `AGENTS.md`; no
 
 ## Per task
 
+0. Re-read the contract files and `## Contract changes` if the task touches a boundary; they may have changed
+   since your last task. When the lane that serves a contract is done (its tasks are ticked in the backlog),
+   build and check against the real thing, not a fake of your own; a test fake must return exactly what the
+   real side returns.
 1. Write the test for the AC first: unit or feature, against the real test databases where the task
    touches data (use the helpers the project's `AGENTS.md` names). It fails for the right reason.
 2. Write the code. Run the **narrow** check: the task's `--filter` command, not the whole suite.
@@ -49,9 +54,10 @@ session's job, not yours.
 ## Hand off: when and how
 
 Stop after the current task and hand off when **any** of these holds:
-- you closed 5–8 tasks in this run;
-- your context was compacted, or it is near ~500k tokens (you cannot see the count: re-reading files you
-  already read, or long tool outputs piling up, are the signs);
+- you closed 3–5 tasks in this run;
+- you made about 150 tool calls, or your context was compacted (you cannot see the token count; the
+  number of calls is the proxy you can see, and re-reading files you already read is a late sign).
+  Every call re-sends your whole context, so a long-lived agent costs far more per task than a fresh one;
 - a task stayed red after 5 attempts;
 - you are blocked: a contract does not fit, or you need a file outside your owned paths.
 
@@ -77,6 +83,10 @@ Then return your report. The main session starts a fresh implementer for the res
   otherwise.
 - **Never add to a static-analysis baseline file.** Fix the error.
 - **No commits, pushes or PRs** unless the brief says to commit.
+- **Shared machine.** Other agents run servers, emulators and databases next to you. Use only the ports the
+  brief gives you (check a port is free before you bind it), record the PID of everything you start, and
+  stop only those PIDs: never `pkill -f`, `killall` or a stop-by-name. Never seed, migrate or reset a
+  service you did not start yourself.
 
 ## Report (the main session reads only this)
 

@@ -37,12 +37,18 @@ A lane is a run of tasks in one part of the code that one implementer does in on
 when its context runs out.
 
 - **L0 — contract, always sequential, committed first** when anything crosses a boundary: schema,
-  API shape, shared types, error format. Each contract is a file. Executors never change it.
+  API shape, shared types, error format. Each contract is a file. Executors never change it. Add an empty
+  `## Contract changes` section to the plan: the main session logs every change made during the run there,
+  one dated line each, and implementers re-read it before each boundary task.
+- **Serving side first.** When a lane consumes a contract another lane serves (a UI on an API), order or
+  split the tasks so the serving tasks land first, or say in the consuming lane's block that it works on a
+  fake until a named task is done and then switches to the real side.
 - **Parallel lanes only when they are really independent:** different owned paths, connected only through
   the L0 contract. Backend and frontend after L0 usually are. Two lanes that need the same file are one lane
   or run in order. More than 3 parallel lanes: split into several PRs.
-- **5–8 tasks per lane-agent.** A lane with more tasks is still one lane; the orchestrator recreates its
-  agent after each hand-off.
+- **3–5 tasks per lane-agent.** A lane with more tasks is still one lane; the orchestrator recreates its
+  agent after each hand-off. A lane that is several times larger than the others (a whole UI next to a
+  small backend) is split into two lanes with separate owned paths, or it becomes the critical path.
 
 ## Tasks
 
@@ -50,7 +56,8 @@ Each task: id (`T1`…), what to do, the ACs it closes, the test that proves it 
 with the code), and the narrow check command from the module's `AGENTS.md` (a `--filter`, not the whole
 suite). Every AC maps to at least one task and one test, except a screen AC (what a user sees in the app),
 which may map to a **UI check scenario** instead (`laravel-vue-skills:ui-check`): list those scenarios
-under `## UI check` in the plan (AC, role, route, what to see). **No end-to-end lane, task or test file**
+under `## UI check` in the plan (AC, role, route, what to see, and the lane that owns it, so the scoped
+UI check after that lane knows what to walk). **No end-to-end lane, task or test file**
 unless `## SDD settings` says the project has an e2e suite; the main session's UI check step covers the
 real app.
 
