@@ -2,9 +2,8 @@
 
 ## 1.1.0
 
-Lessons from a 6-agent run (React port + server + Studio, ~3.5M output tokens; retro in the run's
-`docs/retros/ledger.md`). Average context per implementer call had reached ~520k because agents were kept
-across phases.
+Lessons from a 6-agent run (~3.5M output tokens): see `docs/lessons-2026-12.md`. Average context per
+implementer call had reached ~520k because agents were kept across phases.
 
 ### Changed
 - Hand-off sizing: 3–5 tasks or ~150 tool calls per implementer (was 5–8 tasks or ~500k tokens); tool calls

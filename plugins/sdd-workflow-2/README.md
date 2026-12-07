@@ -4,7 +4,7 @@ Spec-Driven Development, **variant 2 (token-saving)**: a long main session write
 and orchestrates the run; one `implementer` per lane writes code and tests together and hands off after
 3–5 tasks or about 150 tool calls (a fresh agent is cheaper than a long-lived one); one `reviewer` is the
 single gate (plan verification, code and architecture review; Must / Should / Consider, at most 3 rounds).
-Screens are checked after each lane that changes them, and again at the end.
+Screens are checked after each lane that changes them, and again at the end. Why the hand-off and check rules look like this: `docs/lessons-2026-12.md`.
 
 ```
 /sdd-workflow-2:write-spec -> [approve] -> /clear -> /sdd-workflow-2:write-plan -> [approve]
